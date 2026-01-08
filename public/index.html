@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>信管班级树洞 | 匿名留言板</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="navbar">
+        <div class="container">
+            <h1>🌲 班级树洞 <span class="subtitle">说出你的心里话</span></h1>
+        </div>
+    </header>
+    
+    <!-- 主体内容区 -->
+    <main class="container">
+        <!-- 左侧/上方：发布框 -->
+        <section class="input-card">
+            <div class="card-header">
+                <h3>📝 我要留言</h3>
+            </div>
+            <div class="card-body">
+                <textarea id="msgInput" placeholder="在这里写下你想说的话...（支持匿名，畅所欲言）" maxlength="200"></textarea>
+                
+                <!-- 昵称输入框 -->
+                <div class="nickname-input">
+                    <input type="text" id="nicknameInput" placeholder="昵称（可选，默认'匿名'）" maxlength="20">
+                </div>
+                
+                <div class="action-bar">
+                    <span id="charCount">0/200</span>
+                    <button id="sendBtn" class="btn-primary">发送留言 🚀</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 列表区：展示留言 -->
+        <section class="message-area">
+            <div class="list-header">
+                <h2>最新动态</h2>
+                <span class="refresh-tip">自动同步中...</span>
+            </div>
+            
+            <!-- 这里是 JS 动态插入留言的地方 -->
+            <ul id="msgList" class="message-list">
+                <!-- 留言会动态插入到这里 -->
+            </ul>
+        </section>
+    </main>
+    
+    <!-- 底部版权 -->
+    <footer>
+        <p>&copy; 2023 信管系《Web开发技术》课程实践项目</p>
+    </footer>
+    
+    <!-- 引入脚本 -->
+    <script src="script.js"></script>
+</body>
+
+</html>
